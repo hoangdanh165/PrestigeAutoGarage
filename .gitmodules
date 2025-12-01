@@ -1,0 +1,12 @@
+[submodule "backend"]
+	path = backend
+	url = git@github.com:hoangdanh165/GP-BE.git
+	branch = main
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:hoangdanh165/GP-FE.git
+	branch = main
+[submodule "socket_server"]
+	path = socket_server
+	url = git@github.com:hoangdanh165/GP-SS.git
+	branch = main
