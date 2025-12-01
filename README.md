@@ -109,7 +109,7 @@ You can run them all locally on your machine.
 Clone and set up the backend API:
 
 ```bash
-git clone https://github.com/yourname/GP-BE.git
+git clone https://github.com/hoangdanh165/GP-BE.git
 cd backend
 ```
 
@@ -132,8 +132,8 @@ python manage.py runserver 0.0.0.0:8000
 Clone and set up the frontend:
 
 ```bash
-git clone https://github.com/yourname/prestige-auto-garage-frontend.git
-cd prestige-auto-garage-frontend
+git clone https://github.com/hoangdanh165/GP-FE.git
+cd frontend
 ```
 
 Install dependencies:
@@ -161,8 +161,8 @@ npm run dev
 Clone and set up the WebSocket (messaging) server:
 
 ```bash
-git clone https://github.com/yourname/prestige-auto-garage-websocket.git
-cd prestige-auto-garage-websocket
+git clone https://github.com/hoangdanh165/GP-SS.git
+cd socket_server
 ```
 
 Install dependencies:
@@ -174,7 +174,7 @@ npm install
 Configure environment (e.g. .env):
 
 ```bash
-PORT=4000
+PORT=8001
 DB_URL=postgres://user:password@localhost:5432/prestige_auto_garage_db
 ```
 
@@ -191,5 +191,5 @@ Backend (Django API): http://localhost:8000
 
 Frontend (React): http://localhost:3000
 
-WebSocket Server (Node.js): ws://localhost:4000
+WebSocket Server (Node.js): ws://localhost:8001
 ```
