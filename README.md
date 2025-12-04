@@ -1,4 +1,4 @@
-# 🚗 Prestige Auto Garage
+# Prestige Auto Garage
 
 _A modern web application for car maintenance, repair service booking, and real-time customer–garage communication._
 
@@ -7,9 +7,9 @@ It enhances both customer experience and garage workflow efficiency with automat
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 👨‍💼 For Customers
+### For Customers
 
 - **Online appointment booking** for car maintenance or repair
 - **Smart chatbot assistant** for service consultation
@@ -21,7 +21,7 @@ It enhances both customer experience and garage workflow efficiency with automat
 
 ---
 
-### 🛠️ For Admin / Staff
+### For Admin / Staff
 
 - **Manage appointments**
   - View pending, upcoming, ongoing, completed bookings
@@ -37,7 +37,7 @@ It enhances both customer experience and garage workflow efficiency with automat
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Backend (Django)
 
@@ -68,7 +68,7 @@ It enhances both customer experience and garage workflow efficiency with automat
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart LR
@@ -92,7 +92,7 @@ flowchart LR
 
 ---
 
-## 🔧 Local Development Setup
+## Local Development Setup
 
 Prestige Auto Garage is split into **three separate repositories**:
 
@@ -104,7 +104,7 @@ You can run them all locally on your machine.
 
 ---
 
-### 1️⃣ Backend – Django API
+### Backend – Django API
 
 Clone and set up the backend API:
 
@@ -127,7 +127,7 @@ python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
 ```
 
-### 2️⃣ Frontend – React App
+### Frontend – React App
 
 Clone and set up the frontend:
 
@@ -156,7 +156,7 @@ Start the development server
 npm run dev
 ```
 
-### 3️⃣ WebSocket Server – Node.js (Real-Time Messaging)
+### WebSocket Server – Node.js (Real-Time Messaging)
 
 Clone and set up the WebSocket (messaging) server:
 
